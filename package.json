@@ -1,0 +1,20 @@
+{
+  "name": "profit-deck-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "প্রফিট ডেক — ঢাকা, সাব-আরবান ও ঢাকার বাইরে প্রতিটি অর্ডারের কন্ট্রিবিউশন প্রফিট ও ব্রেক-ইভেন ক্যালকুলেটর",
+  "scripts": {
+    "assets": "capacitor-assets generate --android --assetPath assets",
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/filesystem": "^6.0.1",
+    "@capacitor/share": "^6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.2"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "appId": "com.abhi.profitdeck",
+  "appName": "প্রফিট ডেক",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "webContentsDebuggingEnabled": false
+  },
+  "loggingBehavior": "none"
+}
